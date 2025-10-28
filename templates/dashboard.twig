@@ -1,0 +1,38 @@
+{% extends "base.twig" %}
+
+{% block title %}Dashboard - Ticket System{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <div class="container">
+        <h1>Welcome back!</h1>
+        <p>Email: {{ session.user.email }}</p>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <h3>Total Tickets</h3>
+                <p id="totalTickets">Loading...</p>
+            </div>
+            <div class="stat-card">
+                <h3>Open Tickets</h3>
+                <p id="openTickets">Loading...</p>
+            </div>
+            <div class="stat-card">
+                <h3>Closed Tickets</h3>
+                <p id="closedTickets">Loading...</p>
+            </div>
+        </div>
+
+        <div class="recent-tickets">
+            <h2>Recent Tickets</h2>
+            <div id="ticketsList">
+                <p>Loading tickets...</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/js/dashboard.js"></script>
+{% endblock %}

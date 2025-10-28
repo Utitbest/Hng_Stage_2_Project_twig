@@ -1,0 +1,28 @@
+{% extends "base.twig" %}
+
+{% block title %}Login - Ticket System{% endblock %}
+
+{% block content %}
+<div class="auth-page">
+    <div class="auth-container">
+        <h1>Login</h1>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div id="errorMessage" class="error-message"></div>
+            <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+        <p class="auth-link">Don't have an account? <a href="/signup">Sign up</a></p>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/js/auth.js"></script>
+{% endblock %}

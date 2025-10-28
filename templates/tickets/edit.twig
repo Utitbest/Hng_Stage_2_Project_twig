@@ -1,0 +1,22 @@
+{% extends "base.twig" %}
+
+{% block title %}Edit Ticket - Ticket System{% endblock %}
+
+{% block content %}
+<div class="edit-ticket-page">
+    <div class="container">
+        <h1>Edit Ticket</h1>
+
+        <div id="ticketFormContainer">
+            <p>Loading ticket...</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    const ticketId = '{{ ticket_id }}';
+</script>
+<script src="/js/ticket-edit.js"></script>
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends "base.twig" %}
+
+{% block title %}Welcome - Ticket System{% endblock %}
+
+{% block content %}
+<div class="landing-page">
+    <div class="hero">
+        <div class="container">
+            <h1>Welcome to Ticket System</h1>
+            <p>Manage your support tickets efficiently and effectively</p>
+            <div class="cta-buttons">
+                <a href="/login" class="btn btn-primary">Login</a>
+                <a href="/signup" class="btn btn-secondary">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="container">
+            <h2>Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Easy Ticket Management</h3>
+                    <p>Create, update, and track tickets with ease</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Real-time Updates</h3>
+                    <p>Stay informed with instant notifications</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Secure Authentication</h3>
+                    <p>Your data is safe with our secure login system</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

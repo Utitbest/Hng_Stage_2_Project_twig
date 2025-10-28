@@ -1,0 +1,38 @@
+{% extends "base.twig" %}
+
+{% block title %}All Tickets - Ticket System{% endblock %}
+
+{% block content %}
+<div class="tickets-page">
+    <div class="container">
+        <div class="page-header">
+            <h1>All Tickets</h1>
+            <a href="/tickets/create" class="btn btn-primary">Create New Ticket</a>
+        </div>
+
+        <div class="filters">
+            <select id="statusFilter">
+                <option value="">All Statuses</option>
+                <option value="open">Open</option>
+                <option value="in_progress">In Progress</option>
+                <option value="closed">Closed</option>
+            </select>
+
+            <select id="priorityFilter">
+                <option value="">All Priorities</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+        </div>
+
+        <div id="ticketsList" class="tickets-list">
+            <p>Loading tickets...</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/js/tickets.js"></script>
+{% endblock %}
